@@ -133,8 +133,8 @@
 
 ### **1. Clone Repository**
 ```bash
-git clone https://github.com/ibrahimsohofi/manage_sells.git
-cd manage_sells
+git clone https://github.com/ibrahimsohofi/JAMALBRICO_ProductsManager.git
+cdJAMALBRICO_ProductsManager
 ```
 
 ### **2. Install Dependencies**
@@ -150,13 +150,13 @@ cd backend && bun install && cd ..
 ```bash
 # Create MySQL database
 mysql -u root -p
-CREATE DATABASE droguerie_jamal_inventory;
+CREATE DATABASE jamalbrico;
 
 # Run setup script
 bash setup-mysql.sh
 
 # Or manually import
-mysql -u root -p droguerie_jamal_inventory < backend/database.sql
+mysql -u root -p jamalbrico < backend/database.sql
 ```
 
 ### **4. Environment Configuration**
@@ -173,7 +173,7 @@ nano backend/.env
 DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=your_password
-DB_NAME=droguerie_jamal_inventory
+DB_NAME=jamalbrico
 DB_PORT=3306
 PORT=5000
 ```
@@ -240,7 +240,7 @@ Configure `netlify.toml` for serverless functions or deploy backend separately.
 ## 📁 Project Structure
 
 ```
-droguerie-jamal/
+JAMALBRICO_ProductsManager/
 ├── 📁 src/                    # Frontend source code
 │   ├── 📁 components/         # React components
 │   │   ├── 📁 ui/            # shadcn/ui components
@@ -417,7 +417,7 @@ bun install
 
 **Ibrahim Sohofi** - *Lead Developer*
 - GitHub: [@ibrahimsohofi](https://github.com/ibrahimsohofi)
-- Project: [manage_sells](https://github.com/ibrahimsohofi/manage_sells)
+- Project: [manage_sells](https://github.com/ibrahimsohofi/JAMALBRICO_ProductsManager)
 
 ---
 
